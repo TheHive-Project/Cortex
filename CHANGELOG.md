@@ -1,6 +1,10 @@
 # Change Log
 
-## Unreleased
+## 4.2.0-2 (2026-12-17)
+
+ - Dependencies: Patched one CVE reported in third-party libraries.
+
+## 4.2.0 (2026-10-20)
 
  - [DL-7443] feat: PKCE support for OAuth2 authentication (RFC 7636), disabled by default (`auth.oauth2.pkce = true` to enable).
    Thanks to @EnzoCyberSec for the initial proposal ([#494](https://github.com/TheHive-Project/Cortex/pull/494)).
