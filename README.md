@@ -18,7 +18,7 @@ Cortex can be integrated with [MISP](http://www.misp-project.org/) in two ways:
 - MISP can [invoke Cortex analyzers](https://github.com/TheHive-Project/CortexDocs/blob/master/misp.md#invoke-cortex-analyzers-within-misp)
 
 # Try it
-To try Cortex, you can use the [training VM](https://github.com/TheHive-Project/TheHiveDocs/blob/master/training-material.md) or install it by reading the [Installation Guide](https://github.com/TheHive-Project/CortexDocs/blob/master/installation/install-guide.md).
+To try Cortex, you can use the [training VM](https://github.com/TheHive-Project/TheHiveDocs/blob/master/training-material.md) or install it by reading the [Installation Guide](https://docs.strangebee.com/cortex/installation-and-configuration/).
 
 # Details
 ## Architecture
@@ -28,10 +28,10 @@ Cortex is written in Scala. The front-end uses AngularJS with Bootstrap. Its RES
 
 ## Analyzers
 Thanks to Cortex, you can analyze different types of observables using tens of analyzers. As of April 14, 2018, there are 39 publicly available analyzers. Most analyzers come in different flavors. For example, using the VirusTotal analyzer, you can submit a file to VT or simply check the latest available report associated with a file or a hash. The full analyzer list, including flavors and requirements, is maintained in the
-[Cortex Analyzers Requirements Guide](https://github.com/TheHive-Project/CortexDocs/blob/master/analyzer_requirements.md).
+[Cortex Analyzers Requirements Guide](https://docs.strangebee.com/cortex/installation-and-configuration/analyzers-responders/).
 
 ## Documentation
-We have made several guides available in the [Documentation repository](https://github.com/TheHive-Project/CortexDocs).
+We have made several guides available in the [Cortex documentation](https://docs.strangebee.com/cortex/).
 
 # License
 Cortex is an open source and free software released under the [AGPL](https://github.com/TheHive-Project/Cortex/blob/master/LICENSE) (Affero General Public License). We, TheHive Project, are committed to ensure that Cortex will remain a free and open source project on the long-run.
@@ -40,7 +40,7 @@ Cortex is an open source and free software released under the [AGPL](https://git
 Information, news and updates are regularly posted on [TheHive Project Twitter account](https://twitter.com/thehive_project) and on [the blog](https://blog.thehive-project.org/).
 
 # Contributing
-We welcome your contributions, **[particularly new analyzers](https://github.com/TheHive-Project/CortexDocs/blob/master/api/how-to-create-an-analyzer.md)**
+We welcome your contributions, **[particularly new analyzers](https://docs.strangebee.com/cortex/api/how-to-create-an-analyzer/)**
 that can take away the load off overworked fellow analysts. Please feel free 
 to fork the code, play with it, make some patches and send us pull requests 
 using [issues](https://github.com/TheHive-Project/Cortex/issues).
